@@ -29,8 +29,39 @@ This project is containerized using Docker.
 random-fact-app/
 │
 ├──.gitignore
-├── app.py
 ├── Dockerfile
-├── facts.txt
 ├── README.md
+├── app.py
+├── facts.txt
 └── requirements.txt
+
+Installation
+
+Clone Repository:
+git clone https://github.com/kundan2k34/random-fact-app.git
+
+Move into Project Folder:
+cd random-fact-app
+
+Install Dependencies:
+pip install -r requirements.txt
+
+Run Application:
+python app.py
+
+Docker Setup:
+Build Docker Image
+docker build -t factapp .
+
+Run Docker Container:
+docker run factapp
+
+Example Output
+Random Fact:
+Honey never spoils.
+
+API Used:
+https://uselessfacts.jsph.pl/
+
+Author
+Kundan Kumar
